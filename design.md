@@ -8,19 +8,19 @@ Our initial focus was on creating a tournament, and we soon realized the need to
 
 **Check out the flow of our design below:**
 
-<img width="700" alt="Schermafbeelding 2023-09-28 om 13 48 30" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/52d707ef-622b-46d4-ae01-896dbdd090e5">
+<img width="700" alt="Figma design" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/ea4d5eb4-e546-4b80-a37d-6884242a9ce8">
 
 Following this, Ralph and Rosa turned their attention to developing the dashboard for a match. Here, we considered the number of players, scoring, the teams playing against each other, and a scoreboard.
 
 **Check out the dashboard design below:**
 
-<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 28" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/9c108334-12c0-4e86-983e-1fe447a1d12e">
+<img width="700" alt="statsreader page" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/6c286e5b-d5dc-4bcf-8d90-95b0a836ab4e">
 
 Next, we contemplated a user-friendly way to add points. Our clients did this all on one screen, but we decided to create a separate view. This makes it simpler and faster to assign points to teams.
 
 **Check out the design for adding a point below:**
 
-<img width="700" alt="Schermafbeelding 2023-09-28 om 13 49 59" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861375/656c6b43-8268-4ea5-888f-66746443a713">
+<img width="700" alt="statskeeper page" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/a8db5e61-42db-4546-a4dc-6d4cf3210af2">
 
 ## prototype animations
 >work by Sascha 
@@ -30,14 +30,14 @@ I went over the design and made the design interactive. This was done so that we
 ### all variable's
 >work by Sascha
 
-<img width="700" alt="all variable's" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/c3e3ce0b-e844-412c-9f26-2e0c36d19ecf">
+<img width="700" alt="figma componenten" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/8a609d67-d2b6-439a-b0bf-e8c3a935eca9">
 
 Because I wanted to apply this new technology, I thought it would be useful to put the existing design in a car layout so that it all has the same spacing and width. By doing this, I came across things on some pages that were different from other pages and I was able to adjust them properly.
 
 I have also come up with different names and club names, now we can adjust the design to fit the names or handle the names in a different way. the name varies per club and player so now we can take into account that everything fits in this design.
 
-<img width="700" alt="player list" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/36ff0240-3270-4c48-b33d-0e3963650712">
-<img width="700" alt="club list" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/27cf9c58-e83c-4fdc-8cd8-a4bc77f62c7d">
+<img width="700" alt="player list" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/3161f3aa-221e-496f-bdcf-4a06314b2e1c">
+<img width="700" alt="club list" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/28d33013-52cf-4ef0-b21f-2f28c11fd9dc">
 
 Here you can see the life prototype:<br>
 [Bekijk figma prototype](https://www.figma.com/proto/8ky1bKZd1AVCQKnPlJDUhL/ulti.tv?type=design&node-id=43-49309&t=2KQBgKXR1G7E4uzn-0&scaling=min-zoom&page-id=43%3A49308&starting-point-node-id=43%3A49309)
@@ -56,6 +56,6 @@ all pages have almost the same design and therefore always a two-column grid. I 
 
 Luuk had an addition to this. He has the idea that we let +layoute.svlete load a taplate from the library component. These libraries are created with the grid layout we need and we can then import them per page. Hieronder kan je zien welke Tamplates we zouden moeten maken:
 
-<img width="100%" alt="image of all the grid templates we need to use" src="https://github.com/Siem-P/Sprint-17-back-to-static/assets/112861160/7503c6ce-64dd-45b1-838d-bdfca7dda0b3">
+<img width="100%" alt="image of all the grid templates we need to use" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/d434f90f-746e-4c85-b403-c76994268c8b">
 
 Some of these layouts are single use so we have to look at how important it is that they become a component. For example, like the landing page.
