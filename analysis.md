@@ -3,10 +3,9 @@
 
 Ik heb tijdens de briefing goed zitten luisteren wat de opdracht is. Ik heb notaties gemaakt van wat we moeten maken en wat we daar voor nodig hebben. Ik ben blijven doorvragen om zo veel mogelijk van de opdracht te weten. Tijdens en na afloop herhaalde ik besproken onderdelen om te verifiëren dat ik het inderdaad goed begrijp. Nu denk ik een goed beeld heb van wat de opdracht is en moet gaan worden.
 
-<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/5407ac7f-8216-430f-aa21-3d55ac424ece">
-<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/d86a2743-876e-4aa2-93b6-d3f940f20945">
-<img width="800" alt="Onderzoek" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/112861160/4773d181-4208-4399-8252-0255f854322a">
-
+<img width="800" alt="Briefing page 1" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/149d00f7-d328-4e66-8f4f-69e9acf8afea">
+<img width="800" alt="Briefing page 2" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/149d00f7-d328-4e66-8f4f-69e9acf8afea">
+<img width="800" alt="Briefing page 3" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/c98350e8-7f22-4a03-bfeb-9fd5c19ecb56">
 
 ## Debriefing
 
@@ -30,7 +29,7 @@ For UltiTV, we are going to merge two existing websites into one. This means tha
 >work by Siem, Rosa, Ralph, Sascha & Luuk  
 
 
-<img width="800" alt="Schermafbeelding 2023-09-28 om 13 26 51" src="https://github.com/luukbrauckmann/fdnd-s14-l1/assets/64197688/63784b4a-fbb3-424c-b7f1-6a211154c68e">
+<img width="800" alt="van canvas" src="https://github.com/Sascha-davidson/back-to-static/assets/112861160/c74ee2c5-0435-4251-ad1f-326689fc540b">
 
 ## Supabase
 
